@@ -134,4 +134,4 @@ overrides it, set it explicitly:
 
 ## License
 
-MIT
+[MIT](LICENSE)
