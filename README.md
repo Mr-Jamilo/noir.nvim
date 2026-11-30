@@ -15,6 +15,71 @@ but the colorscheme itself is called **`noir`**.
 ![Noir Homepage Preview](images/main.png)
 ![Noir Code Preview](images/code.png)
 
+## Color Palette
+
+The palette below comes from `colors/noir.lua`, which is also returned when the
+colorscheme module is loaded. Duplicate aliases are summarized after the table.
+
+### Core palette
+
+| Swatch | Name | Hex | Used for |
+| --- | --- | --- | --- |
+| ![](https://img.shields.io/badge/-000000?style=flat-square&color=000000) | `black` | `#000000` | Editor background (`Normal`) |
+| ![](https://img.shields.io/badge/-0f0f0f?style=flat-square&color=0f0f0f) | `black2` | `#0f0f0f` | `CursorLine`, tabline, `ColorColumn` |
+| ![](https://img.shields.io/badge/-191919?style=flat-square&color=191919) | `one_bg` | `#191919` | `Pmenu`, floating windows |
+| ![](https://img.shields.io/badge/-282828?style=flat-square&color=282828) | `one_bg2` | `#282828` | Tabs, diff headers |
+| ![](https://img.shields.io/badge/-373737?style=flat-square&color=373737) | `one_bg3` | `#373737` | Selections, LSP references |
+| ![](https://img.shields.io/badge/-4a476b?style=flat-square&color=4a476b) | `grey` | `#4a476b` | Line numbers, whitespace, hints |
+| ![](https://img.shields.io/badge/-545076?style=flat-square&color=545076) | `grey_fg` | `#545076` | Borders, inactive text |
+| ![](https://img.shields.io/badge/-5a567f?style=flat-square&color=5a567f) | `grey_fg2` | `#5a567f` | Dimmed UI text |
+| ![](https://img.shields.io/badge/-605c88?style=flat-square&color=605c88) | `light_grey` | `#605c88` | Comments, muted text |
+| ![](https://img.shields.io/badge/-383550?style=flat-square&color=383550) | `line` | `#383550` | Window splits, indent guides |
+| ![](https://img.shields.io/badge/-2c293e?style=flat-square&color=2c293e) | `statusline_bg` | `#2c293e` | Statusline background |
+| ![](https://img.shields.io/badge/-322f47?style=flat-square&color=322f47) | `lightbg` | `#322f47` | `CursorColumn`, `QuickFixLine` |
+| ![](https://img.shields.io/badge/-ffffff?style=flat-square&color=ffffff) | `white` | `#ffffff` | Emphasized text, titles |
+| ![](https://img.shields.io/badge/-61e2ff?style=flat-square&color=61e2ff) | `blue` | `#61e2ff` | Default foreground, identifiers, cursor |
+| ![](https://img.shields.io/badge/-72f1b8?style=flat-square&color=72f1b8) | `green` | `#72f1b8` | Numbers, constants, success |
+| ![](https://img.shields.io/badge/-ffcc00?style=flat-square&color=ffcc00) | `yellow` | `#ffcc00` | Functions, warnings, directories |
+| ![](https://img.shields.io/badge/-fc199a?style=flat-square&color=fc199a) | `baby_pink` | `#fc199a` | Keywords, types, search |
+| ![](https://img.shields.io/badge/-fe4450?style=flat-square&color=fe4450) | `red` | `#fe4450` | Errors, deletions, breakpoints |
+| ![](https://img.shields.io/badge/-af6df9?style=flat-square&color=af6df9) | `purple` | `#af6df9` | Hints, Visual mode |
+| ![](https://img.shields.io/badge/-ff8b39?style=flat-square&color=ff8b39) | `orange` | `#ff8b39` | Special characters, TODOs |
+
+Several names are aliases of the same color: `darker_black` = `black`,
+`pink` = `red`, `vibrant_green` = `green`, `nord_blue` = `teal` = `cyan` =
+`blue`, `sun` = `yellow`, and `dark_purple` = `purple`. `pmenu_bg` and
+`folder_bg` reuse `green` and `blue` respectively.
+
+### Syntax highlights
+
+| Element | Hex |
+| --- | --- |
+| Normal text | `#61e2ff` |
+| Comments | `#605c88` |
+| Strings | `#b77bf9` |
+| Numbers, booleans, constants | `#72f1b8` |
+| Keywords, types, preprocessor | `#fc199a` |
+| Functions | `#ffcc00` |
+| Identifiers, operators | `#61e2ff` |
+| Errors | `#fe4450` |
+| Warnings | `#ffcc00` |
+| Info | `#72f1b8` |
+| Hints | `#af6df9` |
+| Visual selection background | `#3e3b59` |
+
+### Terminal colors
+
+| ANSI | Hex | ANSI | Hex |
+| --- | --- | --- | --- |
+| 0 | `#322f47` | 8 | `#4a476b` |
+| 1 | `#61e2ff` | 9 | `#61e2ff` |
+| 2 | `#b77bf9` | 10 | `#b77bf9` |
+| 3 | `#fc199a` | 11 | `#fc199a` |
+| 4 | `#ffcc00` | 12 | `#ffcc00` |
+| 5 | `#fc199a` | 13 | `#fc199a` |
+| 6 | `#ff8b39` | 14 | `#ff8b39` |
+| 7 | `#61e2ff` | 15 | `#ffffff` |
+
 ## Installation
 
 ### LazyVim
